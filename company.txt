@@ -1,0 +1,12 @@
+CompanyID | CompanyName | Industry | Employees | AnnualRevenue_MUSD | Country | FoundedYear
+------------------------------------------------------------------------------------------
+C001 | NexaTech | Software | 120 | 15.2 | India | 2016
+C002 | GreenLeaf | Agriculture | 85 | 6.8 | India | 2012
+C003 | SkyLogix | Logistics | 200 | 22.5 | USA | 2010
+C004 | MediCore | Healthcare | 150 | 18.1 | UK | 2014
+C005 | FinBridge | FinTech | 95 | 12.4 | India | 2018
+C006 | AutoNova | Automobile | 300 | 45.0 | Germany | 2008
+C007 | EduSpark | EdTech | 60 | 5.3 | India | 2019
+C008 | RetailHub | E-Commerce | 180 | 30.7 | USA | 2015
+C009 | AgroPlus | Agriculture | 110 | 9.6 | Brazil | 2013
+C010 | CloudZen | Cloud Services | 75 | 11.9 | Singapore | 2020
